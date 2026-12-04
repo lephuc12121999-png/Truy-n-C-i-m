@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a09">
+  <meta name="description" content="Truyện Cõi Âm - thế giới truyện ma, tâm linh và kinh dị.">
+  <title>Truyện Cõi Âm | Những câu chuyện sau nửa đêm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Truyện Cõi Âm trang chủ">
+      <span class="brand-mark">☾</span>
+      <span><b>TRUYỆN CÕI ÂM</b><small>CHUYỆN KỂ SAU NỬA ĐÊM</small></span>
+    </a>
+    <nav class="nav">
+      <a class="active" href="#home">Trang chủ</a>
+      <a href="#library">Thư viện</a>
+      <a href="#vip">Gói VIP</a>
+      <a href="#about">Giới thiệu</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Tìm truyện">⌕</button>
+      <button class="btn btn-outline" id="loginBtn">Đăng nhập</button>
+      <button class="btn btn-gold" id="registerBtn">Tạo tài khoản</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Mở menu">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> THƯ VIỆN TRUYỆN MA & TÂM LINH</div>
+        <h1>Có những chuyện<br><em>không nên kể</em><br>khi trời đã tối.</h1>
+        <p>Bước qua cánh cửa Cõi Âm — nơi những lời thì thầm trong bóng tối hóa thành câu chuyện không thể quên.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold btn-large" href="#library">Khám phá truyện <span>↗</span></a>
+          <a class="text-link" href="#vip">Khám phá quyền lợi VIP <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="moon">☾</span><span>Đeo tai nghe. Giảm ánh sáng.<br><b>Và đừng đọc một mình.</b></span></div>
+      </div>
+      <div class="hero-art" aria-label="Minh họa ngôi nhà bí ẩn trong màn sương">
+        <div class="art-orb"></div><div class="art-moon"></div>
+        <div class="art-house"><span></span><i></i><b></b></div>
+        <div class="art-branches"></div>
+        <div class="art-caption">01 / THE MIDNIGHT ARCHIVE</div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><b>01</b><span>Thế giới truyện<br>đang mở rộng</span></div>
+      <div><b>24/7</b><span>Đọc truyện<br>bất cứ lúc nào</span></div>
+      <div><b>VIP</b><span>Không gian dành<br>cho độc giả thành viên</span></div>
+    </section>
+
+    <section class="section" id="library">
+      <div class="section-head">
+        <div><div class="eyebrow">TUYỂN TẬP CỦA CÕI ÂM</div><h2>Những câu chuyện <em>nổi bật</em></h2></div>
+        <a class="text-link" href="#allStories">Xem toàn bộ thư viện →</a>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-filter="all">Tất cả</button>
+        <button class="filter" data-filter="folk">Truyện dân gian</button>
+        <button class="filter" data-filter="urban">Đô thị</button>
+        <button class="filter" data-filter="spiritual">Tâm linh</button>
+        <button class="filter" data-filter="vip">Dành cho VIP</button>
+      </div>
+      <div class="story-grid" id="storyGrid">
+        <article class="story-card" data-category="folk">
+          <div class="cover cover-one"><span class="cover-label">TRUYỆN DÂN GIAN</span><div class="cover-art">廟</div><b>MIẾU<br>CUỐI LÀNG</b><small>MỖI ĐÊM ĐỀU CÓ NGƯỜI GÕ CỬA</small></div>
+          <div class="story-info"><div class="story-meta">12 chương <span>·</span> Miễn phí</div><h3>Miếu Cuối Làng</h3><p>Một ngôi miếu cũ và lời khấn không ai dám nhắc lại.</p><a href="#reader" class="read-link">Đọc truyện <span>→</span></a></div>
+        </article>
+        <article class="story-card" data-category="urban">
+          <div class="cover cover-two"><span class="cover-label">KINH DỊ ĐÔ THỊ</span><div class="cover-number">03:17</div><b>TẦNG<br>13</b><small>THANG MÁY KHÔNG CÓ NÚT DỪNG</small></div>
+          <div class="story-info"><div class="story-meta">8 chương <span>·</span> Miễn phí</div><h3>Tầng 13</h3><p>Chung cư chỉ có mười hai tầng, vậy tầng 13 ở đâu?</p><a href="#reader" class="read-link">Đọc truyện <span>→</span></a></div>
+        </article>
+        <article class="story-card" data-category="spiritual">
+          <div class="cover cover-three"><span class="cover-label">TÂM LINH · BÍ ẨN</span><div class="cover-eye">◉</div><b>NGƯỜI<br>GỌI TÊN</b><small>ĐỪNG TRẢ LỜI KHI KHÔNG THẤY AI</small></div>
+          <div class="story-info"><div class="story-meta">16 chương <span>·</span> VIP</div><h3>Người Gọi Tên</h3><p>Tiếng gọi vang lên từ căn phòng đã khóa suốt mười năm.</p><a href="#vip" class="read-link">Mở khóa VIP <span>→</span></a></div>
+        </article>
+        <article class="story-card" data-category="vip">
+          <div class="cover cover-four"><span class="cover-label">ĐỘC QUYỀN CÕI ÂM</span><div class="cover-tree">♠</div><b>RỪNG<br>KHÔNG LỐI</b><small>ĐI VÀO DỄ HƠN ĐI RA</small><span class="vip-stamp">VIP</span></div>
+          <div class="story-info"><div class="story-meta">Đang cập nhật <span>·</span> VIP</div><h3>Rừng Không Lối</h3><p>Con đường mòn chỉ xuất hiện sau cơn mưa đầu mùa.</p><a href="#vip" class="read-link">Mở khóa VIP <span>→</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reader-preview" id="reader">
+      <div class="reader-symbol">☾</div>
+      <div><div class="eyebrow">KHÔNG GIAN ĐỌC RIÊNG</div><h2>Một trải nghiệm đọc<br><em>đắm chìm trong bóng tối.</em></h2><p>Giao diện đọc tập trung, dễ chịu cho mắt. Tùy chỉnh cỡ chữ, lưu chương đang đọc và tiếp tục hành trình bất cứ lúc nào.</p></div>
+      <div class="reader-sample"><div class="sample-top">MIẾU CUỐI LÀNG <span>CHƯƠNG 01</span></div><p>Đêm ấy, gió thổi qua hàng tre sau nhà nghe như tiếng ai đang gọi tên. Bà tôi dặn, nếu nghe thấy tiếng gọi sau mười hai giờ, tuyệt đối đừng quay đầu...</p><div class="sample-bottom">— CÕI ÂM —</div></div>
+    </section>
+
+    <section class="vip-section" id="vip">
+      <div class="section-head centered"><div class="eyebrow">BƯỚC SÂU HƠN VÀO CÕI ÂM</div><h2>Chọn cánh cửa <em>VIP</em></h2><p>Mở khóa kho truyện dành riêng cho thành viên Cõi Âm.</p></div>
+      <div class="plans">
+        <article class="plan"><div class="plan-kicker">DÀNH CHO NGƯỜI MỚI</div><h3>VIP Tháng</h3><div class="price">39.000<span>đ / tháng</span></div><ul><li>Đọc toàn bộ truyện VIP</li><li>Cập nhật chương mới</li><li>Lưu lịch sử đọc</li><li>Hủy gia hạn tùy ý</li></ul><button class="btn btn-outline plan-btn" data-plan="vip_month">Chọn VIP tháng</button></article>
+        <article class="plan featured"><div class="popular">ĐƯỢC ƯU ĐÃI</div><div class="plan-kicker">DÀNH CHO ĐỘC GIẢ TRUNG THÀNH</div><h3>VIP Năm</h3><div class="price">299.000<span>đ / năm</span></div><div class="saving">Tiết kiệm 169.000đ so với trả theo tháng</div><ul><li>Toàn bộ quyền lợi VIP</li><li>Truy cập thư viện VIP cả năm</li><li>Không phải thanh toán hàng tháng</li><li>Ưu tiên trải nghiệm truyện mới</li></ul><button class="btn btn-gold plan-btn" data-plan="vip_year">Chọn VIP năm</button></article>
+      </div>
+      <p class="payment-note">Thanh toán chuyển khoản ngân hàng qua SePay · Kích hoạt sau khi hệ thống xác nhận giao dịch.</p>
+    </section>
+
+    <section class="final-cta" id="about"><div class="eyebrow">CÕI ÂM ĐANG CHỜ BẠN</div><h2>Đêm nay, bạn sẽ đọc<br><em>câu chuyện nào?</em></h2><button class="btn btn-gold btn-large" id="ctaRegister">Bắt đầu hành trình <span>↗</span></button></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">☾</span><span><b>TRUYỆN CÕI ÂM</b><small>CHUYỆN KỂ SAU NỬA ĐÊM</small></span></a><p>© 2026 Truyện Cõi Âm. Nội dung thuộc quyền sở hữu của tác giả và đơn vị phát hành.</p><div><a href="#about">Điều khoản</a><a href="#about">Quyền riêng tư</a><a href="#vip">Hỗ trợ VIP</a></div></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Đóng">×</button>
+      <div class="eyebrow">TRUYỆN CÕI ÂM</div><h2 id="modalTitle">Chào mừng trở lại</h2>
+      <p id="modalText">Đăng nhập để lưu truyện và tiếp tục hành trình.</p>
+      <form id="accountForm"><label>Email<input type="email" placeholder="email@example.com" required></label><label>Mật khẩu<input type="password" placeholder="Nhập mật khẩu" required minlength="8"></label><button class="btn btn-gold" type="submit" id="modalSubmit">Tiếp tục</button></form>
+      <small class="modal-disclaimer">Bản xem trước giao diện — chức năng tài khoản sẽ được kết nối với backend ở bước tiếp theo.</small>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
